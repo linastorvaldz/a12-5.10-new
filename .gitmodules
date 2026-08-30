@@ -1,4 +1,4 @@
 [submodule "drivers/net/wireless/realtek/rtw88"]
 	path = drivers/net/wireless/realtek/rtw88
-	url = https://github.com/ahmed-alnassif/rtw88
+	url = https://github.com/linastorvaldz/rtw88
 	branch = inline
